@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@500&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  transition: all 0.3s ease;
+}
+
+body {
+  font-family: 'Rajdhani', sans-serif;
+  background: linear-gradient(135deg, #0f0f0f, #1e1e1e);
+  color: #f4f4f4;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.dark {
+  background: linear-gradient(135deg, #f1f1f1, #dedede);
+  color: #111;
+}
+
+.toggle {
+  position: absolute;
+  top: 25px;
+  right: 25px;
+  padding: 10px 18px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid #888;
+  border-radius: 12px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  backdrop-filter: blur(4px);
+}
+
+.dark .toggle {
+  background: rgba(0, 0, 0, 0.1);
+  color: #000;
+  border: 1px solid #444;
+}
+
+.clock-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.clock {
+  position: relative;
+  width: 250px;
+  height: 250px;
+  border: 10px solid rgba(255,255,255,0.2);
+  border-radius: 50%;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 0 20px rgba(0,0,0,0.7), inset 0 0 10px rgba(255,255,255,0.1);
+}
+
+.dark .clock {
+  border: 10px solid rgba(0,0,0,0.2);
+  background: rgba(0,0,0,0.05);
+  box-shadow: 0 0 20px rgba(0,0,0,0.3), inset 0 0 10px rgba(0,0,0,0.1);
+}
+
+.needle {
+  width: 3px;
+  height: 90px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform-origin: bottom center;
+  transform: translateX(-50%) rotate(0deg);
+  background: #00f7ff;
+  border-radius: 2px;
+  z-index: 10;
+}
+
+.needle.hour {
+  height: 60px;
+  background: #4fc3f7;
+}
+
+.needle.minute {
+  height: 80px;
+  background: #81d4fa;
+}
+
+.needle.second {
+  height: 90px;
+  background: #ff4081;
+}
+
+.center-point {
+  width: 14px;
+  height: 14px;
+  background: #fff;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 10px #00f7ff;
+  z-index: 20;
+}
+
+.dark .center-point {
+  background: #000;
+  box-shadow: 0 0 10px #111;
+}
+
+.time {
+  margin-top: 25px;
+  font-size: 48px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-shadow: 0 0 6px #00f7ff;
+}
+
+.dark .time {
+  text-shadow: 0 0 4px #333;
+}
+
+.date {
+  margin-top: 8px;
+  font-size: 20px;
+  color: #aaa;
+}
+
+.dark .date {
+  color: #333;
+}
+
+.number {
+  position: absolute;
+  color: #ccc;
+  font-size: 18px;
+  font-weight: bold;
+  transform: translate(-50%, -50%);
+}
+
+.number1  { top: 18%; left: 74%; }
+.number2  { top: 31%; left: 86%; }
+.number3  { top: 50%; left: 92%; }
+.number4  { top: 69%; left: 86%; }
+.number5  { top: 81%; left: 74%; }
+.number6  { top: 88%; left: 50%; }
+.number7  { top: 81%; left: 26%; }
+.number8  { top: 69%; left: 14%; }
+.number9  { top: 50%; left: 8%; }
+.number10 { top: 31%; left: 14%; }
+.number11 { top: 18%; left: 26%; }
+.number12 { top: 11%; left: 50%; }
